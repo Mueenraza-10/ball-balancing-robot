@@ -21,7 +21,7 @@ The platform is a three-leg parallel arrangement between a fixed bottom plate an
 
 ## Repository Status
 
-Design files, firmware and control code are being added progressively.
+Documentation, images and demonstration media for this project are being added progressively.
 
 ## Author
 
